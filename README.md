@@ -1,6 +1,8 @@
 # btc-race-24h-20261201-1800 — slow trend-following cbBTC bot
 
-[![make.fun](https://img.shields.io/badge/make.fun-btc--race--24h--20261201--1800-191419)](https://make.fun/c/btc-race-24h-20261201-1800)
+[![make.fun](https://make.fun/badge/btc-race-24h-20261201-1800.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800)
+[![rank](https://make.fun/badge/btc-race-24h-20261201-1800/mihawnk-nft/btc-race-24h-20261201-1800/rank.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800)
+[![reward](https://make.fun/badge/btc-race-24h-20261201-1800/mihawnk-nft/btc-race-24h-20261201-1800/reward.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800)
 [![Python 3.13](https://img.shields.io/badge/Python-3.13%20stdlib%20only-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-191419)](LICENSE)
 
